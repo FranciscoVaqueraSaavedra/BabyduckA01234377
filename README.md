@@ -4,51 +4,6 @@ Compilador y máquina virtual para **Patito**, una versión en español del leng
 
 Proyecto final de compiladores · Francisco Vaquera Saavedra (A01234377).
 
-## Qué hace
-
-El compilador es de una sola pasada: mientras analiza el programa, revisa la semántica y genera cuádruplos con direcciones virtuales. Al terminar, la máquina virtual ejecuta esos cuádruplos.
-
-- **Análisis léxico** con expresiones regulares (`lexer.py`), con número de línea en los errores.
-- **Análisis sintáctico** LALR(1) con PLY (`parser.py`).
-- **Análisis semántico** con cubo semántico, tablas de variables y directorio de funciones; reporta todos los errores de una vez.
-- **Código intermedio**: cuádruplos con direcciones virtuales en 10 segmentos de memoria.
-- **Máquina virtual** con memoria por contextos, que permite funciones con parámetros y recursión.
-
-## El lenguaje
-
-```
-programa ejemplo;
-variable
-    n, r : entero;
-
-entero fact(k : entero)
-{
-    si (k < 2) {
-        regresa 1;
-    };
-    regresa k * fact(k - 1);
-};
-
-principal {
-    leer(n);
-    r = fact(n);
-    imprimir("Factorial:", r);
-}
-fin
-```
-
-| Elemento | Sintaxis |
-| --- | --- |
-| Tipos | `entero`, `flotante` |
-| Variables | `variable a, b : entero;` |
-| Funciones | `entero f(x : entero) { ... };` o `vacio f(...) { ... };` |
-| Asignación | `x = expresion;` |
-| Condición | `si (cond) { ... } sino { ... };` |
-| Ciclo | `mientras (cond) hacer { ... };` |
-| Entrada y salida | `leer(a, b);` · `imprimir("texto", expresion);` |
-| Retorno | `regresa expresion;` |
-| Operadores | `+ - * /` · `> < == !=` · signo `-` |
-
 ## Cómo ejecutarlo
 
 Requiere Python 3. PLY ya viene incluida en la carpeta `ply/`, así que no hace falta instalar nada.
@@ -59,7 +14,6 @@ python main.py tests/factorial_recursivo.patito  # corre un programa
 python main.py tests/interactivo_leer.patito     # usa leer: escribe 5, luego 8.5 y 9.5
 ```
 
-Para cada programa se muestran los cuádruplos generados y después la salida de la ejecución.
 
 ## Estructura
 
