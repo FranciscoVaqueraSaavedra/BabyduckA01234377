@@ -1,0 +1,7 @@
+programa prueba3;
+variable
+    x : entero
+principal {
+    x = 10;
+}
+fin

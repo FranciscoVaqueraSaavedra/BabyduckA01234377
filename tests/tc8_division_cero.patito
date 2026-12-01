@@ -1,0 +1,11 @@
+programa tc8_div_cero;
+variable
+    a, b, r : flotante;
+
+principal {
+    a = 10.0;
+    b = 0.0;
+    r = a / b;
+    imprimir(r);
+}
+fin

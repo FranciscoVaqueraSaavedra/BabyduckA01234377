@@ -1,0 +1,10 @@
+programa prueba1;
+variable
+    x, y : entero;
+    z : flotante;
+principal {
+    x = 10;
+    y = 5 * 3 + 2;
+    imprimir ( "El resultado es", y ) ;
+}
+fin

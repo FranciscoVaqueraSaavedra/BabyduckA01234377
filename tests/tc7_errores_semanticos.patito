@@ -1,0 +1,24 @@
+programa tc7_semanticos;
+variable
+    n : entero;
+    f : flotante;
+
+vacio avisar(x : entero) {
+    imprimir(x);
+    regresa 1;
+};
+
+entero duplicar(v : entero) {
+    regresa v * 2;
+};
+
+principal {
+    n = 3.14;
+    n = avisar(5);
+    n = duplicar(1, 2);
+    n = duplicar(2.5);
+    si (n + 1) {
+        imprimir(n);
+    };
+}
+fin

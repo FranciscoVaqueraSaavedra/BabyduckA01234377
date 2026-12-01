@@ -1,0 +1,14 @@
+programa factorial_recursivo;
+
+entero fact(n : entero)
+{
+    si ( n < 2 ) {
+        regresa 1;
+    };
+    regresa n * fact(n - 1);
+};
+
+principal {
+    imprimir ( "Factorial recursivo de 6 es:", fact(6) );
+}
+fin

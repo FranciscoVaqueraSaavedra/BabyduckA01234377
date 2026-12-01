@@ -1,0 +1,15 @@
+programa saltos;
+variable
+    x : entero;
+principal {
+    x = 0;
+    mientras ( x < 5 ) hacer {
+        x = x + 1;
+    };
+    si ( x > 2 ) {
+        imprimir ( "Mayor" );
+    } sino {
+        imprimir ( "Menor" );
+    };
+}
+fin

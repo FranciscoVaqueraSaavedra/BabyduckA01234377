@@ -1,0 +1,29 @@
+programa interactivo_leer;
+variable
+    n : entero;
+    c1, c2, prom : flotante;
+
+entero fact(k : entero)
+variable
+    res, i : entero;
+{
+    res = 1;
+    i = 1;
+    mientras (i < k + 1) hacer {
+        res = res * i;
+        i = i + 1;
+    };
+    regresa res;
+};
+
+principal {
+    imprimir("Ingresa un entero para calcular su factorial:");
+    leer(n);
+    imprimir("Factorial de", n, "es:", fact(n));
+
+    imprimir("Ingresa dos calificaciones:");
+    leer(c1, c2);
+    prom = (c1 + c2) / 2;
+    imprimir("Promedio:", prom);
+}
+fin

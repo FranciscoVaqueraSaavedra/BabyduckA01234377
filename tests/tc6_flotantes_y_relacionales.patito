@@ -1,0 +1,32 @@
+programa tc6_flotantes;
+variable
+    a, b : entero;
+    x, y, res : flotante;
+
+flotante promedio(p1 : flotante, p2 : flotante)
+variable
+    suma : flotante;
+{
+    suma = p1 + p2;
+    regresa suma / 2.0;
+};
+
+principal {
+    a = 10;
+    b = -4;
+    x = 7.5;
+    y = -2.5;
+    res = promedio(x, y) + (a + b) / 2.0;
+    imprimir("Resultado mixto:", res);
+
+    si (a != b) {
+        imprimir("a y b son diferentes");
+    };
+
+    si (res == 5.5) {
+        imprimir("Igualdad exacta correcta");
+    } sino {
+        imprimir("Igualdad fallida");
+    };
+}
+fin

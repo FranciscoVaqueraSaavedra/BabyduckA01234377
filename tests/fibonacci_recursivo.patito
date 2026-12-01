@@ -1,0 +1,14 @@
+programa fibonacci_recursivo;
+
+entero fib(n : entero)
+{
+    si ( n < 2 ) {
+        regresa n;
+    };
+    regresa fib(n - 1) + fib(n - 2);
+};
+
+principal {
+    imprimir ( "Fibonacci recursivo de 10 es:", fib(10) );
+}
+fin

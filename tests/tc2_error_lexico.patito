@@ -1,0 +1,5 @@
+programa prueba2;
+principal {
+    x = @10;
+}
+fin

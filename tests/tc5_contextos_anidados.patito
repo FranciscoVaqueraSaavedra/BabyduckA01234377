@@ -1,0 +1,31 @@
+programa contextos_anidados;
+variable
+    x : entero;
+
+entero suma(a : entero, b : entero)
+variable
+    x : entero;
+{
+    x = a + b;
+    regresa x;
+};
+
+entero doble(v : entero)
+variable
+    x : entero;
+{
+    x = v * 2;
+    regresa x;
+};
+
+vacio mostrar(etiqueta : entero, valor : entero)
+{
+    imprimir ( "Paso", etiqueta, "-> valor:", valor );
+};
+
+principal {
+    x = 100;
+    mostrar(1, doble(suma(3, 4)));
+    mostrar(2, x);
+}
+fin
